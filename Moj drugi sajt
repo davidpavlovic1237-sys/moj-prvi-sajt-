@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pavlović Design</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>PAVLOVIĆ DESIGN</h2>
+        <nav>
+            <a href="#pocetna">Početna</a>
+            <a href="#usluge">Usluge</a>
+            <a href="#kontakt">Kontakt</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="pocetna">
+        <h1>Ideje pretvaramo u dizajn.</h1>
+        <p>Profesionalna izrada logotipa za vaš biznis.</p>
+        <a href="#kontakt" class="dugme">Kontaktiraj nas</a>
+    </section>
+
+    <section class="usluge" id="usluge">
+        <h2>Naše usluge</h2>
+        <div class="kartica">
+            <h3>Izrada logotipa</h3>
+            <p>Moderan i jedinstven dizajn za vaš brend.</p>
+        </div>
+        <div class="kartica">
+            <h3>Grafički dizajn</h3>
+            <p>Kreativna rešenja za vaš biznis.</p>
+        </div>
+    </section>
+
+    <section id="kontakt">
+        <h2>Kontakt</h2>
+        <p>Zainteresovani ste za saradnju?</p>
+        <a href="mailto:tvojemail@gmail.com" class="dugme">
+            Pošalji email
+        </a>
+    </section>
+
+    <footer>
+        © 2026 Pavlović Design
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
