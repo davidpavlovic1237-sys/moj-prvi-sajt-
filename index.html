@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pavlović Design</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #090909;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 9%;
+    background: #111;
+    border-bottom: 1px solid #252525;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #e63946;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #e63946;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background: radial-gradient(circle, #351014, #090909 65%);
+}
+
+.hero h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #e63946;
+}
+
+.hero p {
+    color: #aaa;
+    font-size: 19px;
+    margin-bottom: 35px;
+}
+
+.btn {
+    padding: 16px 35px;
+    background: #e63946;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #a91d28;
+    transform: scale(1.05);
+}
+
+section {
+    padding: 90px 10%;
+    text-align: center;
+}
+
+h2 {
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    background: #171717;
+    border: 1px solid #292929;
+    border-radius: 12px;
+    padding: 35px;
+    width: 280px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #e63946;
+}
+
+.card h3 {
+    color: #e63946;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #aaa;
+    line-height: 1.6;
+}
+
+.about {
+    background: #111;
+}
+
+.about p {
+    color: #aaa;
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.contact p {
+    color: #aaa;
+    margin-bottom: 30px;
+}
+
+footer {
+    background: #111;
+    text-align: center;
+    padding: 25px;
+    color: #777;
+    border-top: 1px solid #252525;
+}
+
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 14px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">PAVLOVIĆ DESIGN</div>
+
+    <nav>
+        <a href="#home">Početna</a>
+        <a href="#services">Usluge</a>
+        <a href="#about">O nama</a>
+        <a href="#contact">Kontakt</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Design your <span>future.</span></h1>
+    <p>Moderan dizajn. Jedinstven identitet. Vaš brend.</p>
+    <a href="#contact" class="btn">Započni saradnju</a>
+</div>
+
+<section id="services">
+    <h2>Naše usluge</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Izrada logotipa</h3>
+            <p>Jedinstveni logotipi koji predstavljaju vaš biznis.</p>
+        </div>
+
+        <div class="card">
+            <h3>Grafički dizajn</h3>
+            <p>Kreativna vizuelna rešenja za vaš brend.</p>
+        </div>
+
+        <div class="card">
+            <h3>Branding</h3>
+            <p>Profesionalni vizuelni identitet vašeg poslovanja.</p>
+        </div>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>O nama</h2>
+    <p>
+        Pavlović Design je kreativni projekat posvećen
+        modernom grafičkom dizajnu i izradi logotipa.
+        Naš cilj je da svaka ideja dobije svoj jedinstven izgled.
+    </p>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Hajde da sarađujemo!</h2>
+    <p>Imate ideju? Javite nam se.</p>
+
+    <a href="mailto:davidpavlovic1236@gmail.com" class="btn">
+        Kontaktiraj nas
+    </a>
+</section>
+
+<footer>
+    © 2026 Pavlović Design | Sva prava zadržana
+</footer>
+
+</body>
+</html>
